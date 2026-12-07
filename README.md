@@ -68,7 +68,7 @@ AZ4C-RAG_ASSISTANT/
 
 **Requirements:**
 
-- Python 3.10 or newer
+- Python3.11.9 
 - Git
 - An LLM endpoint compatible with the project's configuration
 
@@ -113,7 +113,7 @@ The Sentence Transformers library downloads the embedding model when it is first
 Use the email address associated with your AZ4C invitation:
 
 ```bash
-python data/generate.py --me richabajari@gmail.com
+python data/generate.py --me <your-registered-email>
 ```
 
 This generates the handbook and sample question data required by the assistant.
