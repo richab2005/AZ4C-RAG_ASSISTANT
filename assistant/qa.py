@@ -104,7 +104,8 @@ def answer(question: str) -> dict:
 
     
     response = chat(messages, temperature=0.0, max_tokens=200).strip()
-    
+    print("DEBUG - Retrieved content:", [c["content"][:300] for c in results])
+    print("DEBUG - LLM response:", repr(response))
     # Handle unsupported questions
     if response.upper().startswith("UNSUPPORTED"):
         return {
